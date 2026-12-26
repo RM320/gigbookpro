@@ -1,0 +1,42 @@
+GigBook - full app for your phone (PWA setup bundle)
+====================================================
+
+This ZIP contains the complete GigBook app (not the demo) plus this guide.
+It is a Progressive Web App (PWA): a small website that installs to your
+phone's home screen, opens full-screen and keeps working offline. It is not
+listed in the App Store or Google Play, and there is no .apk or .ipa file.
+
+What is inside
+  index.html, styles.css, sw.js, manifest.webmanifest
+  js\      the app code (build-config.js has demo: false)
+  icons\   home-screen icons
+
+Install on a phone (about 2 minutes)
+  1. Unzip this folder on your computer.
+  2. Upload everything inside the GigBook-Phone folder to any HTTPS static
+     host that serves plain files. Free options include Netlify Drop,
+     Cloudflare Pages and GitHub Pages; regular web hosting works too.
+     The phone's browser must reach it at an https:// address.
+  3. Open that https:// address on your phone.
+  4. iPhone / iPad (Safari): tap Share, then Add to Home Screen.
+     Android (Chrome): tap the three-dot menu, then Install app (or Add to
+     Home screen).
+  5. Launch GigBook from the new home-screen icon.
+
+How data works
+  Entries are saved in this browser's storage for the address where you
+  hosted the app. Nothing is sent to a GigBook server; there is no account
+  or sync. Clearing this site's browser data, removing the home-screen app
+  and deleting its site data, or losing the phone removes the book.
+  Use Settings -> Backup everything regularly, and restore that JSON file
+  on a PC or another phone with Settings -> Restore a backup.
+
+Using it on a PC too
+  The full Windows installer (GigBook-Setup.exe) is a separate download
+  from the same unlock. Data does not sync between the PC app and the
+  phone app; use Backup everything / Restore a backup to move it.
+
+Requirements
+  A modern iPhone or iPad (Safari) or Android phone (Chrome), and an HTTPS
+  web address hosting this folder. For updates, upload the new files over
+  the old ones and reload the app twice.
